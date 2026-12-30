@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 184" width="160" height="184" role="img" aria-labelledby="cm-rey-blanco-title cm-rey-blanco-desc"><title id="cm-rey-blanco-title">Chessmio · rey · blanco · V133</title><desc id="cm-rey-blanco-desc">Pieza vectorial de ajedrez Playful-Tech, peana canonica y geometria compartida entre colores.</desc><defs>
+    <radialGradient id="cm-rey-blanco-head" cx="30%" cy="22%" r="83%">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".43" stop-color="#D9EBF6"/><stop offset=".75" stop-color="#9AC2D4"/><stop offset="1" stop-color="#83AEC2"/></radialGradient>
+    
+    <linearGradient id="cm-rey-blanco-body" x1="0" y1="0" x2="1" y2="0.16">
+      <stop offset="0" stop-color="#719CAF"/><stop offset=".13" stop-color="#BDD9E7"/><stop offset=".29" stop-color="#FFFFFF"/><stop offset=".43" stop-color="#F3F9FD"/><stop offset=".7" stop-color="#A7CADC"/><stop offset="1" stop-color="#5A8399"/></linearGradient>
+    <linearGradient id="cm-rey-blanco-band" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#C5D5DD"/>
+      <stop offset="0.38" stop-color="#FCFEFF"/>
+      <stop offset="1" stop-color="#C1D1DB"/>
+    </linearGradient>
+    <linearGradient id="cm-rey-blanco-foot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B5C7D1"/>
+      <stop offset="0.38" stop-color="#EEF5F8"/>
+      <stop offset="1" stop-color="#B7CAD4"/>
+    </linearGradient>
+  <linearGradient id="cm-rey-blanco-highlight-top" gradientUnits="userSpaceOnUse" x1="51" y1="18" x2="93" y2="54"><stop offset="0" stop-color="#5C8198" stop-opacity="0.08"/><stop offset="0.16" stop-color="#6D8EA2" stop-opacity="0.92"/><stop offset="0.76" stop-color="#7393A7" stop-opacity="0.8"/><stop offset="1" stop-color="#7F99A9" stop-opacity="0.06"/></linearGradient><linearGradient id="cm-rey-blanco-highlight-side" gradientUnits="userSpaceOnUse" x1="68" y1="79" x2="57" y2="136"><stop offset="0" stop-color="#5C8198" stop-opacity="0.04"/><stop offset="0.16" stop-color="#6D8EA2" stop-opacity="0.79"/><stop offset="0.76" stop-color="#7393A7" stop-opacity="0.67"/><stop offset="1" stop-color="#7F99A9" stop-opacity="0.025"/></linearGradient><linearGradient id="cm-rey-blanco-highlight-crown" gradientUnits="userSpaceOnUse" x1="60" y1="19" x2="97" y2="19"><stop offset="0" stop-color="#5C8198" stop-opacity="0.01"/><stop offset="0.16" stop-color="#6D8EA2" stop-opacity="0.72"/><stop offset="0.76" stop-color="#7393A7" stop-opacity="0.61"/><stop offset="1" stop-color="#7F99A9" stop-opacity="0.01"/></linearGradient><linearGradient id="cm-rey-blanco-collar" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#C5D5DD"/>
+      <stop offset="0.38" stop-color="#FCFEFF"/>
+      <stop offset="1" stop-color="#C1D1DB"/>
+    </linearGradient>
+    </defs>
+  <g transform="translate(0 -3.5)"><path d="M61.3 84.4 C64.5 105.3 59.6 123.6 42.8 141 H117.2 C100.4 123.6 95.5 105.3 98.7 84.4 Z" fill="url(#cm-rey-blanco-body)" stroke="#315C74" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/><path d="M43.4 41.7 L44.4 30.0 Q44.6 26.1 49.1 27.9 L64.4 39.1 Q70 43.6 74.5 39.5 L80 33.4 L85.5 39.5 Q90 43.6 95.6 39.1 L110.9 27.9 Q115.4 26.1 115.6 30.0 L116.6 41.7 L110.5 65.2 Q109.7 71.4 102 72.3 H58 Q50.3 71.4 49.5 65.2 Z" fill="url(#cm-rey-blanco-head)" stroke="#315C74" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M55.4 46.1 Q56.1 53.5 56.9 61.0" fill="none" stroke="url(#cm-rey-blanco-highlight-crown)" stroke-linecap="round" stroke-width="1.7"/><path d="M64.80 90.50 C67.15 107.20 61.25 125.0 50.40 137.0" fill="none" stroke="url(#cm-rey-blanco-highlight-side)" stroke-linecap="round" stroke-width="1.65"/><rect x="50.5" y="72.5" width="59" height="12.6" rx="6.3" fill="url(#cm-rey-blanco-collar)" stroke="#315C74" stroke-width="2.0"/><path d="M76 79 H84" fill="none" stroke="#6EADC8" stroke-linecap="round" stroke-opacity="0.86"/><path d="M 78 11 H 82 Q 85.25 11 85.25 14.25 V 21.25 H 95.4 Q 98.85 21.25 98.85 24.7 V 27.8 Q 98.85 31.25 95.4 31.25 H 85.25 V 43.1 Q 85.25 46.3 82 46.3 H 78 Q 74.75 46.3 74.75 43.1 V 31.25 H 64.6 Q 61.15 31.25 61.15 27.8 V 24.7 Q 61.15 21.25 64.6 21.25 H 74.75 V 14.25 Q 74.75 11 78 11 Z" fill="url(#cm-rey-blanco-head)" stroke="#315C74" stroke-width="2.2" stroke-linejoin="round"/><path d="M79 15.1 V20.4" fill="none" stroke="url(#cm-rey-blanco-highlight-top)" stroke-linecap="round" stroke-width="1.55"/><rect x="35" y="136" width="90" height="21" rx="10.5" fill="url(#cm-rey-blanco-band)" stroke-width="1.5" stroke="#829CAC"/><rect x="25" y="150" width="110" height="27" rx="12.5" fill="url(#cm-rey-blanco-foot)" stroke-width="1.6" stroke="#829CAC"/><path d="M72 164 H88" stroke="#86A9BC" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/></g></svg>

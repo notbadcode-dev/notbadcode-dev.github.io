@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 184" width="160" height="184" role="img" aria-labelledby="chessmio-peon-negro-title chessmio-peon-negro-desc">
+  <title id="chessmio-peon-negro-title">Chessmio · peon · negro · V105</title>
+  <desc id="chessmio-peon-negro-desc">Pieza vectorial de ajedrez Playful-Tech, peana canonica y geometria compartida entre colores.</desc>
+  <defs>
+    <radialGradient id="cm-peon-negro-head" cx="30%" cy="22%" r="83%">
+      <stop offset="0" stop-color="#BBD2EA"/><stop offset=".43" stop-color="#ADCDEF"/><stop offset=".75" stop-color="#84B9F2"/><stop offset="1" stop-color="#497EC0"/></radialGradient>
+    <linearGradient id="cm-peon-negro-neck" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#427ABD"/><stop offset=".18" stop-color="#8DBBED"/><stop offset=".38" stop-color="#B1D1ED"/><stop offset=".68" stop-color="#87B6E8"/><stop offset="1" stop-color="#376DAF"/></linearGradient>
+    <linearGradient id="cm-peon-negro-body" x1="0" y1="0" x2="1" y2="0.16">
+      <stop offset="0" stop-color="#3F75B6"/><stop offset=".13" stop-color="#80B4ED"/><stop offset=".29" stop-color="#B0D1EE"/><stop offset=".43" stop-color="#8BC1F9"/><stop offset=".7" stop-color="#558FCE"/><stop offset="1" stop-color="#3977B5"/></linearGradient>
+    <linearGradient id="cm-peon-negro-band" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#334B5F"/>
+      <stop offset="0.38" stop-color="#738FA1"/>
+      <stop offset="1" stop-color="#324B5D"/>
+    </linearGradient>
+    <linearGradient id="cm-peon-negro-foot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2E4A5D"/>
+      <stop offset="0.38" stop-color="#688597"/>
+      <stop offset="1" stop-color="#2D495C"/>
+    </linearGradient>
+  <linearGradient id="cm-peon-negro-highlight-top" gradientUnits="userSpaceOnUse" x1="51" y1="18" x2="93" y2="54"><stop offset="0" stop-color="#B0E0F9" stop-opacity="0.0688"/><stop offset="0.16" stop-color="#C4F2FF" stop-opacity="0.7912"/><stop offset="0.76" stop-color="#ABD8F0" stop-opacity="0.688"/><stop offset="1" stop-color="#9AC3DC" stop-opacity="0.0516"/></linearGradient><linearGradient id="cm-peon-negro-highlight-side" gradientUnits="userSpaceOnUse" x1="68" y1="79" x2="57" y2="136"><stop offset="0" stop-color="#B0E0F9" stop-opacity="0.0129"/><stop offset="0.16" stop-color="#C4F2FF" stop-opacity="0.645"/><stop offset="0.76" stop-color="#ABD8F0" stop-opacity="0.5074"/><stop offset="1" stop-color="#9AC3DC" stop-opacity="0.00516"/></linearGradient><linearGradient id="cm-peon-negro-collar" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#274874"/>
+      <stop offset="0.38" stop-color="#99BDE9"/>
+      <stop offset="1" stop-color="#254978"/>
+    </linearGradient>
+    </defs>
+  <g transform="translate(0 -3.5)">
+    <path d="M68 55 C69 64 68 71 66 79 H94 C92 71 91 64 92 55 Z" fill="url(#cm-peon-negro-neck)" stroke="#DBF0FF" stroke-width="2.5"/>
+    <path d="M67 81 C69 100 65 116 55 128 Q48 137 42 141 Q80 147 118 141 Q112 137 105 128 C95 116 91 100 93 81 Z" fill="url(#cm-peon-negro-body)" stroke="#DBF0FF" stroke-width="2.75" stroke-linejoin="round"/>
+    <path d="M64 83.8 Q80 87.3 96 83.8" fill="none" stroke="#0D1A25" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.14"/>
+    <rect x="58.5" y="74.5" width="43" height="11.5" rx="5.75" fill="url(#cm-peon-negro-collar)" stroke="#DBF0FF" stroke-width="2.5"/>
+    <path d="M76.5 80 H83.5" fill="none" stroke="#DBF0FF" stroke-width="1.7" stroke-opacity="0.86" stroke-linecap="round"/>
+    <circle cx="80" cy="38" r="25.5" fill="url(#cm-peon-negro-head)" stroke="#DBF0FF" stroke-width="2.7"/>
+    <path d="M62.42 29.80 A19.4 19.4 0 0 1 86.95 19.89" fill="none" stroke="url(#cm-peon-negro-highlight-top)" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" id="cm-peon-negro-cabeza"/><path d="M72.45 91.00 C72.40 108.15 66.65 123.15 55.82 134.90" fill="none" stroke="url(#cm-peon-negro-highlight-side)" stroke-width="1.68" stroke-linecap="round" stroke-linejoin="round" id="cm-peon-negro-cuerpo"/><rect x="35" y="136" width="90" height="21" rx="10.5" fill="url(#cm-peon-negro-band)" stroke-width="1.5" stroke="#7292A5"/>
+    <rect x="25" y="150" width="110" height="27" rx="12.5" fill="url(#cm-peon-negro-foot)" stroke-width="1.6" stroke="#7292A5"/>
+    <path d="M72 164 H88" stroke="#A6C7D3" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+  </g>
+</svg>

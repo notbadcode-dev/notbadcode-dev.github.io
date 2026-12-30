@@ -1,0 +1,120 @@
+{
+  "configVersion": 1,
+  "timestamp": 1798587398444,
+  "index": "/winniemio/chessmio/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/winniemio/chessmio/assets/chessmio/brand.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-alfil-blanco-v128.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-alfil-negro-v128.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-caballo-blanco-v120.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-caballo-negro-v120.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-peon-blanco-v105.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-peon-negro-v105.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-reina-blanco-v101.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-reina-negro-v101.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-rey-blanco-v133.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-rey-negro-v133.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-torre-blanco-v101.svg",
+        "/winniemio/chessmio/assets/chessmio/piezas/chessmio-torre-negro-v101.svg",
+        "/winniemio/chessmio/assets/chessmio/promocion/chessmio-marcador-promocion-v104-blanco.svg",
+        "/winniemio/chessmio/assets/chessmio/promocion/chessmio-marcador-promocion-v104-negro.svg",
+        "/winniemio/chessmio/assets/chessmio/promocion/chessmio-peon-negativo-v104-blanco.svg",
+        "/winniemio/chessmio/assets/chessmio/promocion/chessmio-peon-negativo-v104-negro.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-b.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-k.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-n.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-p.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-q.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-r.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-b.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-k.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-n.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-p.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-q.svg",
+        "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-r.svg",
+        "/winniemio/chessmio/assets/chessmio/wordmark-dark.svg",
+        "/winniemio/chessmio/assets/chessmio/wordmark.svg",
+        "/winniemio/chessmio/chunk-AHAQSPZZ.js",
+        "/winniemio/chessmio/chunk-C4TM6CJB.js",
+        "/winniemio/chessmio/icons/icon-192.png",
+        "/winniemio/chessmio/icons/icon-512.png",
+        "/winniemio/chessmio/index.html",
+        "/winniemio/chessmio/main-IVHLABLO.js",
+        "/winniemio/chessmio/manifest.webmanifest",
+        "/winniemio/chessmio/styles-IBOA4S5T.css",
+        "/winniemio/chessmio/worker-T5B4UKOK.js"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/winniemio/chessmio/assets/chessmio/brand.svg": "c8c42276d638c97fa935a894b7b3cb16ea9dee08",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-alfil-blanco-v128.svg": "4b90df03eb7bf9cd05d0e87bc290ec11dda7c8d3",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-alfil-negro-v128.svg": "57d2150c167d3eb8d27dc0e404334567a9e488cb",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-caballo-blanco-v120.svg": "2853905206d9286a50f5c1425ecb87cb564d799b",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-caballo-negro-v120.svg": "c0f3c4a914cb4f4d582f3a3eefbdbb65eca3ad1e",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-peon-blanco-v105.svg": "9d3c147004b3b1b60569442e35abb0fe4ae0f6c7",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-peon-negro-v105.svg": "928a780d69a8196daa9a603572af0c825b351bc7",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-reina-blanco-v101.svg": "f275edf8cdd47410278c6d69767d665ff9c14240",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-reina-negro-v101.svg": "bb33012415b74312e6463ecb536b026be24ded10",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-rey-blanco-v133.svg": "5dd9c6d71173027ba0dca5269e965167f780e179",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-rey-negro-v133.svg": "3e0b1efb5f27e6e931edc8f886abed4f63c02fb9",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-torre-blanco-v101.svg": "5d4726cf4ec8dc53e29a30d60de63d8b5bc9a01e",
+    "/winniemio/chessmio/assets/chessmio/piezas/chessmio-torre-negro-v101.svg": "dc5694d04aff6d1a0208a78f8240659220f4aaae",
+    "/winniemio/chessmio/assets/chessmio/promocion/chessmio-marcador-promocion-v104-blanco.svg": "146a51ca44dd8d42b3e74ee2968890c375de5b20",
+    "/winniemio/chessmio/assets/chessmio/promocion/chessmio-marcador-promocion-v104-negro.svg": "c5d433fe290b97949ff7fb175a9b6bd555a6aaea",
+    "/winniemio/chessmio/assets/chessmio/promocion/chessmio-peon-negativo-v104-blanco.svg": "fb72c1a28cc923e0b6990240da218c2538aab30c",
+    "/winniemio/chessmio/assets/chessmio/promocion/chessmio-peon-negativo-v104-negro.svg": "f2c7037b78db6b3e803729fac431cecf91c527fb",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-b.svg": "4140612fa9f651292f6bc266318d7580d1c462ff",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-k.svg": "00997407dfaa32ce76d96cead40ace0da0c7d5c4",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-n.svg": "8d1a48bab203e3cd89782ef104de485c3deec6fc",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-p.svg": "30165cc729c3e76b99fe351da8ed1decab927f6f",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-q.svg": "43b25be28e68431f240a5de411557dbc8db2700c",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/b-r.svg": "383ceca58efb8b224166cc99bf3561774d9ac11f",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-b.svg": "a26e40454aed9cfd093f300f6368bf4f51677f1e",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-k.svg": "98f9c13c9019351577aa853988228455d6f6cf02",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-n.svg": "05d70235cd3943816a45bc60bff8d59f0793352c",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-p.svg": "240ca9143340b6fec0d99e80760f88aa3c1d50f7",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-q.svg": "b3f0fe60f08da7f7599e0c8e98a29df759620a62",
+    "/winniemio/chessmio/assets/chessmio/rc20-pieces/w-r.svg": "da01aabfd0567b274e8c0ba2f062175cc300601f",
+    "/winniemio/chessmio/assets/chessmio/wordmark-dark.svg": "0a13ad3f16b3b61d14d865ec0624371f3257f630",
+    "/winniemio/chessmio/assets/chessmio/wordmark.svg": "1ac2b617af46b38392346af23a98b72c7f06b087",
+    "/winniemio/chessmio/chunk-AHAQSPZZ.js": "0c1f63db1ac3dbba9d8ea85a8dccd23008e48d54",
+    "/winniemio/chessmio/chunk-C4TM6CJB.js": "da36f1aa30ab77030ae191e97e7ed03e136a7ef4",
+    "/winniemio/chessmio/icons/icon-192.png": "245c258a0532ac107222a46d77d024784943c6c4",
+    "/winniemio/chessmio/icons/icon-512.png": "5796e8594296dfb9e60c6aea92e900edeb7d58a7",
+    "/winniemio/chessmio/index.html": "2275ae96b71df690b19457564bd678180b8702d4",
+    "/winniemio/chessmio/main-IVHLABLO.js": "d7204044cb3fc80c3030051a94768d0dba5288c1",
+    "/winniemio/chessmio/manifest.webmanifest": "4cc74b7c8138c4866ff738a2599df9d5a09c2d54",
+    "/winniemio/chessmio/styles-IBOA4S5T.css": "b5716bd26a2eae52df649269ba79b8e2096c7cda",
+    "/winniemio/chessmio/worker-T5B4UKOK.js": "bfcbbce84f54c0ae20eebe238609a415bba74b57"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}

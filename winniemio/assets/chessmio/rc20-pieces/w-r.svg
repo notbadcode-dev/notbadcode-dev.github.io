@@ -1,0 +1,40 @@
+<!-- Visual asset from verified Chessmio RC20; SHA-256 e5909ffcd417da77b45d79bbdc4986f46a2c355736204e1c72febe5cc47301b8. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 184" role="img"><title>Chessmio RC20 blanca r</title><defs xmlns="http://www.w3.org/2000/svg">
+    <radialGradient id="cm-rook-corrected-blanco-head" cx="30%" cy="22%" r="83%">
+      <stop offset="0" stop-color="#FFFFFF"></stop>
+      <stop offset="0.53" stop-color="#F2F7FA"></stop>
+      <stop offset="1" stop-color="#C9D7DE"></stop>
+    </radialGradient>
+    <linearGradient id="cm-rook-corrected-blanco-neck" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#CBD9E1"></stop>
+      <stop offset="0.38" stop-color="#F9FCFD"></stop>
+      <stop offset="1" stop-color="#C5D5DE"></stop>
+    </linearGradient>
+    <linearGradient id="cm-rook-corrected-blanco-body" x1="0" y1="0" x2="1" y2="0.16">
+      <stop offset="0" stop-color="#BCD0DA"></stop>
+      <stop offset="0.28" stop-color="#FEFFFF"></stop>
+      <stop offset="0.68" stop-color="#E7F0F4"></stop>
+      <stop offset="1" stop-color="#B7C9D4"></stop>
+    </linearGradient>
+    <linearGradient id="cm-rook-corrected-blanco-band" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#C5D5DD"></stop>
+      <stop offset="0.38" stop-color="#FCFEFF"></stop>
+      <stop offset="1" stop-color="#C1D1DB"></stop>
+    </linearGradient>
+    <linearGradient id="cm-rook-corrected-blanco-foot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B5C7D1"></stop>
+      <stop offset="0.38" stop-color="#EEF5F8"></stop>
+      <stop offset="1" stop-color="#B7CAD4"></stop>
+    </linearGradient>
+  </defs>
+  <g xmlns="http://www.w3.org/2000/svg" transform="translate(0 -3.5)">
+    <path d="M56.5 75 C57.7 88 58.5 96 57.5 105 C56.4 117 52.4 130 46 141 Q80 145 114 141 C107.6 130 103.6 117 102.5 105 C101.5 96 102.3 88 103.5 75 Z" fill="url(#cm-rook-corrected-blanco-body)" stroke="#829CAC" stroke-width="1.35" stroke-linejoin="round"></path>
+    <path d="M42.5 43 H117.5 L108.3 63 H51.7 Z" fill="url(#cm-rook-corrected-blanco-body)" stroke="#829CAC" stroke-width="1.35" stroke-linejoin="round"></path>
+    <path d="M43.5 13 H51.5 V25.5 H59 V13 H101 V25.5 H108.5 V13 H116.5 Q118 13 118 14.5 V44 H42 V14.5 Q42 13 43.5 13 Z" fill="url(#cm-rook-corrected-blanco-body)" stroke="#829CAC" stroke-width="1.5" stroke-linejoin="round"></path>
+    <rect x="49" y="61" width="62" height="12.5" rx="6.25" fill="url(#cm-rook-corrected-blanco-band)" stroke="#829CAC" stroke-width="1.1"></rect>
+    <path d="M76.5 67.4 H83.5" fill="none" stroke="#6EADC8" stroke-width="1.7" stroke-opacity="0.86" stroke-linecap="round"></path>
+    <rect x="35" y="136" width="90" height="21" rx="10.5" fill="url(#cm-rook-corrected-blanco-band)" stroke-width="1.5" stroke="#829CAC"></rect>
+    <rect x="25" y="150" width="110" height="27" rx="12.5" fill="url(#cm-rook-corrected-blanco-foot)" stroke-width="1.6" stroke="#829CAC"></rect>
+    <path d="M72 164 H88" stroke="#86A9BC" stroke-width="2.2" stroke-linecap="round" opacity="0.9"></path>
+  </g>
+</svg>

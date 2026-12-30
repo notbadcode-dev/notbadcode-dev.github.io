@@ -1,0 +1,371 @@
+{
+  "format": 1,
+  "version": "0.9.0",
+  "base": "/winniemio/",
+  "files": {
+    ".nojekyll": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "assets/chessmio/brand.svg": {
+      "sha256": "c8a95eb5f1d70699f6c7bc126a8e156f12232c51ca3ed1d12a61e2f316c9e99b",
+      "bytes": 5178
+    },
+    "assets/chessmio/piezas/chessmio-alfil-blanco-v128.svg": {
+      "sha256": "7bb63317e9b309adc8bb1997a9a39a5c5c96d599bd5ad357c91f5b372f4a2955",
+      "bytes": 4651
+    },
+    "assets/chessmio/piezas/chessmio-alfil-negro-v128.svg": {
+      "sha256": "f4f6d5afd38412fd398bc5c053afb0346b092041e068af98d646b46b49195d35",
+      "bytes": 4652
+    },
+    "assets/chessmio/piezas/chessmio-caballo-blanco-v120.svg": {
+      "sha256": "43f255577a78cd237d560db322c5af4d70235e97f56131019090304aea91bed7",
+      "bytes": 4321
+    },
+    "assets/chessmio/piezas/chessmio-caballo-negro-v120.svg": {
+      "sha256": "5a2764ffe5055b61d288f662705109163e9156e2652d420886fbd97c90a49e1d",
+      "bytes": 4316
+    },
+    "assets/chessmio/piezas/chessmio-peon-blanco-v105.svg": {
+      "sha256": "9c662c60dcb9ac219fc7fdcd87a07f2687fde76776dbbece09442ab4500d573d",
+      "bytes": 4491
+    },
+    "assets/chessmio/piezas/chessmio-peon-negro-v105.svg": {
+      "sha256": "0a79484dcb6cf16eb09844dbed44524460fe7e5efa37c816ee3297eb3acc7cb2",
+      "bytes": 4482
+    },
+    "assets/chessmio/piezas/chessmio-reina-blanco-v101.svg": {
+      "sha256": "1ba0302e7c1e99e99437d7a15b27e81da7b4747279fdce5abdf25b503a683320",
+      "bytes": 5218
+    },
+    "assets/chessmio/piezas/chessmio-reina-negro-v101.svg": {
+      "sha256": "cbd59cae268e8a010911b7f927630a3c1778765b8de23674488a98628807c6d0",
+      "bytes": 5213
+    },
+    "assets/chessmio/piezas/chessmio-rey-blanco-v133.svg": {
+      "sha256": "88acf12675f61124fa15eb7e7300135da8152144ad1ed2e198c5256f30fd4385",
+      "bytes": 4830
+    },
+    "assets/chessmio/piezas/chessmio-rey-negro-v133.svg": {
+      "sha256": "2201e1f787cb77f227079ae34476d309ab681a442c3f25b456cbd0f74ffafec7",
+      "bytes": 4831
+    },
+    "assets/chessmio/piezas/chessmio-torre-blanco-v101.svg": {
+      "sha256": "ce050443d295d3fc2ab927b165da33e0564ecce0bab661552c703e8b1c7f3f8e",
+      "bytes": 4532
+    },
+    "assets/chessmio/piezas/chessmio-torre-negro-v101.svg": {
+      "sha256": "5a9f18849d1bd358bf95c7d7cc3a195641f269fc8a0efe0f06208eb9156512e2",
+      "bytes": 4534
+    },
+    "assets/chessmio/promocion/chessmio-marcador-promocion-v104-blanco.svg": {
+      "sha256": "67628c6bb77050b85ffa2ddee593dcbcb29d3d72c79eec885f0efcd7bc12a1d3",
+      "bytes": 1685
+    },
+    "assets/chessmio/promocion/chessmio-marcador-promocion-v104-negro.svg": {
+      "sha256": "648d2171a25eecce03c8530990b5ea0b806158f4ab31ac75f08165dfd2744a96",
+      "bytes": 1681
+    },
+    "assets/chessmio/promocion/chessmio-peon-negativo-v104-blanco.svg": {
+      "sha256": "40b64cac2cad48996cbf4fbc1566e93eebed9fbe831fdaf9111bc8f30ea811e1",
+      "bytes": 789
+    },
+    "assets/chessmio/promocion/chessmio-peon-negativo-v104-negro.svg": {
+      "sha256": "baa093e881c275322a90b6c2308ca341104e962f54825e289e0d4401290fc81f",
+      "bytes": 788
+    },
+    "assets/chessmio/rc20-pieces/b-b.svg": {
+      "sha256": "ed113aab8c3a9f98cdabba44ea9adb73c0fb60aa56d0ce08c04df047fe43b79c",
+      "bytes": 1942
+    },
+    "assets/chessmio/rc20-pieces/b-k.svg": {
+      "sha256": "27001b2e8174cd1513c3f98a7096b50c79b69a7235471613e06ecdba2a08c4a6",
+      "bytes": 1977
+    },
+    "assets/chessmio/rc20-pieces/b-n.svg": {
+      "sha256": "a162e4b299ce9fd6ffb63dd0c03e61f30933b71c6802d53b8c319ab45c7086aa",
+      "bytes": 2413
+    },
+    "assets/chessmio/rc20-pieces/b-p.svg": {
+      "sha256": "c28992534acdd70871eb30991ddd0598cd956b320f12de832a230b6e8d7aa46c",
+      "bytes": 3323
+    },
+    "assets/chessmio/rc20-pieces/b-q.svg": {
+      "sha256": "2d5b2a68fd71dd84e9b4473e4a1a0cd3d91bd94f1fc0641d512c6f08857fa275",
+      "bytes": 2283
+    },
+    "assets/chessmio/rc20-pieces/b-r.svg": {
+      "sha256": "b0e1839fc77db242132a1c9c9f901bada78d1b98e05416ebc8008d78469502f6",
+      "bytes": 3075
+    },
+    "assets/chessmio/rc20-pieces/w-b.svg": {
+      "sha256": "1b8b28ef6d1059b71dd391a6b03eb5ca1fc6bcffcfa9f1619fdf9398caa5e49a",
+      "bytes": 1943
+    },
+    "assets/chessmio/rc20-pieces/w-k.svg": {
+      "sha256": "7c1e1dbeb37a212f22c050f97e54bcd657b3bf1f45d763b8dcea816ab4fbbd95",
+      "bytes": 1978
+    },
+    "assets/chessmio/rc20-pieces/w-n.svg": {
+      "sha256": "52559f7c02b65be27ccff8be089233fc2d766086a582d9c27bb6c54fed801d6e",
+      "bytes": 2414
+    },
+    "assets/chessmio/rc20-pieces/w-p.svg": {
+      "sha256": "650934fd20d82a88c44058ca49f27adcc8990bca48c6143374e9714e322b070b",
+      "bytes": 3335
+    },
+    "assets/chessmio/rc20-pieces/w-q.svg": {
+      "sha256": "f48204bd3ced330e631dfe6cd87fec22ed700dac7fd76211715c045de00bc7c9",
+      "bytes": 2284
+    },
+    "assets/chessmio/rc20-pieces/w-r.svg": {
+      "sha256": "9c95e120e0e9a76abd209d10bb4be5bebbf82afd2806fa40c689a4e53e8bb3d5",
+      "bytes": 3087
+    },
+    "assets/chessmio/wordmark-dark.svg": {
+      "sha256": "57f58ecee72c3a93e00dc399d5f87ce948564f03aa0f61af9caa6568bb268fc7",
+      "bytes": 15099
+    },
+    "assets/chessmio/wordmark.svg": {
+      "sha256": "aa30850813c6366a01004eff106aba3ed2e2c4f811285cbd3c38fa65addd4de7",
+      "bytes": 15099
+    },
+    "chessmio/assets/chessmio/brand.svg": {
+      "sha256": "c8a95eb5f1d70699f6c7bc126a8e156f12232c51ca3ed1d12a61e2f316c9e99b",
+      "bytes": 5178
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-alfil-blanco-v128.svg": {
+      "sha256": "7bb63317e9b309adc8bb1997a9a39a5c5c96d599bd5ad357c91f5b372f4a2955",
+      "bytes": 4651
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-alfil-negro-v128.svg": {
+      "sha256": "f4f6d5afd38412fd398bc5c053afb0346b092041e068af98d646b46b49195d35",
+      "bytes": 4652
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-caballo-blanco-v120.svg": {
+      "sha256": "43f255577a78cd237d560db322c5af4d70235e97f56131019090304aea91bed7",
+      "bytes": 4321
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-caballo-negro-v120.svg": {
+      "sha256": "5a2764ffe5055b61d288f662705109163e9156e2652d420886fbd97c90a49e1d",
+      "bytes": 4316
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-peon-blanco-v105.svg": {
+      "sha256": "9c662c60dcb9ac219fc7fdcd87a07f2687fde76776dbbece09442ab4500d573d",
+      "bytes": 4491
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-peon-negro-v105.svg": {
+      "sha256": "0a79484dcb6cf16eb09844dbed44524460fe7e5efa37c816ee3297eb3acc7cb2",
+      "bytes": 4482
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-reina-blanco-v101.svg": {
+      "sha256": "1ba0302e7c1e99e99437d7a15b27e81da7b4747279fdce5abdf25b503a683320",
+      "bytes": 5218
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-reina-negro-v101.svg": {
+      "sha256": "cbd59cae268e8a010911b7f927630a3c1778765b8de23674488a98628807c6d0",
+      "bytes": 5213
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-rey-blanco-v133.svg": {
+      "sha256": "88acf12675f61124fa15eb7e7300135da8152144ad1ed2e198c5256f30fd4385",
+      "bytes": 4830
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-rey-negro-v133.svg": {
+      "sha256": "2201e1f787cb77f227079ae34476d309ab681a442c3f25b456cbd0f74ffafec7",
+      "bytes": 4831
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-torre-blanco-v101.svg": {
+      "sha256": "ce050443d295d3fc2ab927b165da33e0564ecce0bab661552c703e8b1c7f3f8e",
+      "bytes": 4532
+    },
+    "chessmio/assets/chessmio/piezas/chessmio-torre-negro-v101.svg": {
+      "sha256": "5a9f18849d1bd358bf95c7d7cc3a195641f269fc8a0efe0f06208eb9156512e2",
+      "bytes": 4534
+    },
+    "chessmio/assets/chessmio/promocion/chessmio-marcador-promocion-v104-blanco.svg": {
+      "sha256": "67628c6bb77050b85ffa2ddee593dcbcb29d3d72c79eec885f0efcd7bc12a1d3",
+      "bytes": 1685
+    },
+    "chessmio/assets/chessmio/promocion/chessmio-marcador-promocion-v104-negro.svg": {
+      "sha256": "648d2171a25eecce03c8530990b5ea0b806158f4ab31ac75f08165dfd2744a96",
+      "bytes": 1681
+    },
+    "chessmio/assets/chessmio/promocion/chessmio-peon-negativo-v104-blanco.svg": {
+      "sha256": "40b64cac2cad48996cbf4fbc1566e93eebed9fbe831fdaf9111bc8f30ea811e1",
+      "bytes": 789
+    },
+    "chessmio/assets/chessmio/promocion/chessmio-peon-negativo-v104-negro.svg": {
+      "sha256": "baa093e881c275322a90b6c2308ca341104e962f54825e289e0d4401290fc81f",
+      "bytes": 788
+    },
+    "chessmio/assets/chessmio/rc20-pieces/b-b.svg": {
+      "sha256": "ed113aab8c3a9f98cdabba44ea9adb73c0fb60aa56d0ce08c04df047fe43b79c",
+      "bytes": 1942
+    },
+    "chessmio/assets/chessmio/rc20-pieces/b-k.svg": {
+      "sha256": "27001b2e8174cd1513c3f98a7096b50c79b69a7235471613e06ecdba2a08c4a6",
+      "bytes": 1977
+    },
+    "chessmio/assets/chessmio/rc20-pieces/b-n.svg": {
+      "sha256": "a162e4b299ce9fd6ffb63dd0c03e61f30933b71c6802d53b8c319ab45c7086aa",
+      "bytes": 2413
+    },
+    "chessmio/assets/chessmio/rc20-pieces/b-p.svg": {
+      "sha256": "c28992534acdd70871eb30991ddd0598cd956b320f12de832a230b6e8d7aa46c",
+      "bytes": 3323
+    },
+    "chessmio/assets/chessmio/rc20-pieces/b-q.svg": {
+      "sha256": "2d5b2a68fd71dd84e9b4473e4a1a0cd3d91bd94f1fc0641d512c6f08857fa275",
+      "bytes": 2283
+    },
+    "chessmio/assets/chessmio/rc20-pieces/b-r.svg": {
+      "sha256": "b0e1839fc77db242132a1c9c9f901bada78d1b98e05416ebc8008d78469502f6",
+      "bytes": 3075
+    },
+    "chessmio/assets/chessmio/rc20-pieces/w-b.svg": {
+      "sha256": "1b8b28ef6d1059b71dd391a6b03eb5ca1fc6bcffcfa9f1619fdf9398caa5e49a",
+      "bytes": 1943
+    },
+    "chessmio/assets/chessmio/rc20-pieces/w-k.svg": {
+      "sha256": "7c1e1dbeb37a212f22c050f97e54bcd657b3bf1f45d763b8dcea816ab4fbbd95",
+      "bytes": 1978
+    },
+    "chessmio/assets/chessmio/rc20-pieces/w-n.svg": {
+      "sha256": "52559f7c02b65be27ccff8be089233fc2d766086a582d9c27bb6c54fed801d6e",
+      "bytes": 2414
+    },
+    "chessmio/assets/chessmio/rc20-pieces/w-p.svg": {
+      "sha256": "650934fd20d82a88c44058ca49f27adcc8990bca48c6143374e9714e322b070b",
+      "bytes": 3335
+    },
+    "chessmio/assets/chessmio/rc20-pieces/w-q.svg": {
+      "sha256": "f48204bd3ced330e631dfe6cd87fec22ed700dac7fd76211715c045de00bc7c9",
+      "bytes": 2284
+    },
+    "chessmio/assets/chessmio/rc20-pieces/w-r.svg": {
+      "sha256": "9c95e120e0e9a76abd209d10bb4be5bebbf82afd2806fa40c689a4e53e8bb3d5",
+      "bytes": 3087
+    },
+    "chessmio/assets/chessmio/wordmark-dark.svg": {
+      "sha256": "57f58ecee72c3a93e00dc399d5f87ce948564f03aa0f61af9caa6568bb268fc7",
+      "bytes": 15099
+    },
+    "chessmio/assets/chessmio/wordmark.svg": {
+      "sha256": "aa30850813c6366a01004eff106aba3ed2e2c4f811285cbd3c38fa65addd4de7",
+      "bytes": 15099
+    },
+    "chessmio/chunk-AHAQSPZZ.js": {
+      "sha256": "5414ceef9cbda6b291fbf31fbe1e5c9fe35013f8a20923c0b621c5d705823c05",
+      "bytes": 729081
+    },
+    "chessmio/chunk-C4TM6CJB.js": {
+      "sha256": "c12880657df6a8649658fd89ce4c1384da50e4e66008a846d11c6444a82f47fc",
+      "bytes": 1206539
+    },
+    "chessmio/icons/icon-192.png": {
+      "sha256": "afc0e328985b476fe522b6128a15dc0fb4af9ee6bdd0012c1a3f0aea205759d7",
+      "bytes": 10632
+    },
+    "chessmio/icons/icon-512.png": {
+      "sha256": "a3afe44f3c41fee9d8d4572a6e777d9c50e69319eb7e371d57ac33de30d2217e",
+      "bytes": 36443
+    },
+    "chessmio/index.html": {
+      "sha256": "f55e51f5d16a9cae76695e55e2fcf46cb2b0ba63f5d4653550ea7f865a3f9a79",
+      "bytes": 9662
+    },
+    "chessmio/main-IVHLABLO.js": {
+      "sha256": "20e00d74562ff6669f622cbd73dd418dc96cc7501832bd78c87e9471f63ecf32",
+      "bytes": 143858
+    },
+    "chessmio/manifest.webmanifest": {
+      "sha256": "f3e7a62044b1a2918f1fef04f7a18e5741f9514fbe8a066d001df831a6a1eb4b",
+      "bytes": 396
+    },
+    "chessmio/ngsw-worker.js": {
+      "sha256": "dcc59fdca050762b4f61852929383b1ffe53f8e8784965b50c5cb28ad2c1adea",
+      "bytes": 84643
+    },
+    "chessmio/ngsw.json": {
+      "sha256": "d06ac749b4be8b1b2b3664066dfd0c94b505fd299ff6b95dbbf81491735edb60",
+      "bytes": 8023
+    },
+    "chessmio/safety-worker.js": {
+      "sha256": "2df8905dc1736290ab3687df537c491ca59058cd0a1b903f93fb1fb596209cc3",
+      "bytes": 785
+    },
+    "chessmio/styles-IBOA4S5T.css": {
+      "sha256": "729fa4abbb8b0e55c3bda0ef99566a6aee3399760c8595eaf3f71a04f19c5288",
+      "bytes": 10255
+    },
+    "chessmio/worker-basic.min.js": {
+      "sha256": "2df8905dc1736290ab3687df537c491ca59058cd0a1b903f93fb1fb596209cc3",
+      "bytes": 785
+    },
+    "chessmio/worker-T5B4UKOK.js": {
+      "sha256": "2b20cf93682ab53b081db33091fed7967957178f44469f454baf7b0b83a33594",
+      "bytes": 36975
+    },
+    "chunk-BOd3jJek.js": {
+      "sha256": "f57d89ffe33b402e85b55123f4733f0391ede3d78d944b3585759d2d65c06354",
+      "bytes": 540313
+    },
+    "chunk-CeTY7GPe.js": {
+      "sha256": "055e502c43ee1731510b3d90ceba8e84dc0413bd6b0093475d8df4af4dc0fd21",
+      "bytes": 161134
+    },
+    "chunk-CPq0gQtL.js": {
+      "sha256": "9b0c63a1e929cd7e27109761642b152752193ab9728a934ae176ac2b6e5e4e53",
+      "bytes": 2450
+    },
+    "icons/icon-192.png": {
+      "sha256": "9087cc105ae846f6854c0da0059532a31fbecf935f569e3218e4d918ee576fcb",
+      "bytes": 1688
+    },
+    "icons/icon-512.png": {
+      "sha256": "294c65d1a9db551053dafe114f5b13d3765a5b524e8f3a8503f57f1c53ba2717",
+      "bytes": 5173
+    },
+    "index.html": {
+      "sha256": "25abbc21c81b1d762365262c97c9fa03ac6bea2bde27abba495f43af78056620",
+      "bytes": 9652
+    },
+    "main-UN343L26.js": {
+      "sha256": "ff739e6a32319cd8ab763fb8fe6d13d9c3c31f014005bdc51e83e3da309e906f",
+      "bytes": 1365354
+    },
+    "manifest.webmanifest": {
+      "sha256": "77364335ccd23e0109f81bd6c2bb1e140015e7251e78263985c498a9a63b2eb9",
+      "bytes": 394
+    },
+    "ngsw-worker.js": {
+      "sha256": "dcc59fdca050762b4f61852929383b1ffe53f8e8784965b50c5cb28ad2c1adea",
+      "bytes": 84643
+    },
+    "ngsw.json": {
+      "sha256": "17b9e087ab2a1a08bb5360bcae5e5c606556103490aa18143353c5ef13aa9de6",
+      "bytes": 7702
+    },
+    "safety-worker.js": {
+      "sha256": "2df8905dc1736290ab3687df537c491ca59058cd0a1b903f93fb1fb596209cc3",
+      "bytes": 785
+    },
+    "styles-IBOA4S5T.css": {
+      "sha256": "729fa4abbb8b0e55c3bda0ef99566a6aee3399760c8595eaf3f71a04f19c5288",
+      "bytes": 10255
+    },
+    "THIRD_PARTY_NOTICES.txt": {
+      "sha256": "a3d5bffc922a0bf84e2d3ed03ca0ebe436600f48298bd819761dbcd32bf34bc8",
+      "bytes": 44893
+    },
+    "worker-basic.min.js": {
+      "sha256": "2df8905dc1736290ab3687df537c491ca59058cd0a1b903f93fb1fb596209cc3",
+      "bytes": 785
+    },
+    "worker-T5B4UKOK.js": {
+      "sha256": "2b20cf93682ab53b081db33091fed7967957178f44469f454baf7b0b83a33594",
+      "bytes": 36975
+    }
+  }
+}

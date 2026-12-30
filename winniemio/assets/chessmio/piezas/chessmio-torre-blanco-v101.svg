@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 184" width="160" height="184" role="img" aria-labelledby="chessmio-torre-blanco-title chessmio-torre-blanco-desc">
+  <title id="chessmio-torre-blanco-title">Chessmio · torre · blanco · V101</title>
+  <desc id="chessmio-torre-blanco-desc">Pieza vectorial de ajedrez Playful-Tech, peana canonica y geometria compartida entre colores.</desc>
+  <defs>
+    
+    
+    <linearGradient id="cm-torre-blanco-body" x1="0" y1="0" x2="1" y2="0.16">
+      <stop offset="0" stop-color="#719CAF"/><stop offset=".13" stop-color="#BDD9E7"/><stop offset=".29" stop-color="#FFFFFF"/><stop offset=".43" stop-color="#F3F9FD"/><stop offset=".7" stop-color="#A7CADC"/><stop offset="1" stop-color="#5A8399"/></linearGradient>
+    <linearGradient id="cm-torre-blanco-band" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#C5D5DD"/>
+      <stop offset="0.38" stop-color="#FCFEFF"/>
+      <stop offset="1" stop-color="#C1D1DB"/>
+    </linearGradient>
+    <linearGradient id="cm-torre-blanco-foot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B5C7D1"/>
+      <stop offset="0.38" stop-color="#EEF5F8"/>
+      <stop offset="1" stop-color="#B7CAD4"/>
+    </linearGradient>
+  <linearGradient id="cm-torre-blanco-highlight-side" gradientUnits="userSpaceOnUse" x1="68" y1="79" x2="57" y2="136"><stop offset="0" stop-color="#5C8198" stop-opacity="0.01"/><stop offset="0.16" stop-color="#6D8EA2" stop-opacity="0.74"/><stop offset="0.76" stop-color="#7393A7" stop-opacity="0.57"/><stop offset="1" stop-color="#7F99A9" stop-opacity="0.009"/></linearGradient><linearGradient id="cm-torre-blanco-highlight-crown" gradientUnits="userSpaceOnUse" x1="60" y1="19" x2="97" y2="19"><stop offset="0" stop-color="#5C8198" stop-opacity="0.035"/><stop offset="0.16" stop-color="#6D8EA2" stop-opacity=".66"/><stop offset="0.76" stop-color="#7393A7" stop-opacity=".58"/><stop offset="1" stop-color="#7F99A9" stop-opacity=".02"/></linearGradient><linearGradient id="cm-torre-blanco-highlight-neck" gradientUnits="userSpaceOnUse" x1="50" y1="46" x2="55" y2="60"><stop offset="0" stop-color="#A1BECC" stop-opacity="0.01"/><stop offset="0.16" stop-color="#E1F0F8" stop-opacity="0.62"/><stop offset="0.76" stop-color="#D8E9F3" stop-opacity="0.52"/><stop offset="1" stop-color="#93B3C3" stop-opacity="0.009"/></linearGradient><linearGradient id="cm-torre-blanco-collar" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#C5D5DD"/>
+      <stop offset="0.38" stop-color="#FCFEFF"/>
+      <stop offset="1" stop-color="#C1D1DB"/>
+    </linearGradient>
+    </defs>
+  <g transform="translate(0 -3.5)">
+    <path d="M56.5 75 C57.7 88 58.5 96 57.5 105 C56.4 117 52.4 130 46 141 Q80 145 114 141 C107.6 130 103.6 117 102.5 105 C101.5 96 102.3 88 103.5 75 Z" fill="url(#cm-torre-blanco-body)" stroke="#285368" stroke-width="2.25" stroke-linejoin="round"/>
+    <path d="M42.5 43 H117.5 L108.3 63 H51.7 Z" fill="url(#cm-torre-blanco-body)" stroke="#285368" stroke-width="2.25" stroke-linejoin="round"/>
+    <path d="M43.5 13 H50.9 V26.7 H59.9 V13 H100.1 V26.7 H109.1 V13 H116.5 Q118 13 118 14.5 V44 H42 V14.5 Q42 13 43.5 13 Z" fill="url(#cm-torre-blanco-body)" stroke="#285368" stroke-width="2.4" stroke-linejoin="round"/>
+    <rect x="49" y="61" width="62" height="12.5" rx="6.25" fill="url(#cm-torre-blanco-collar)" stroke="#285368" stroke-width="2.0"/>
+    <path d="M76.5 67.4 H83.5" fill="none" stroke="#6EADC8" stroke-width="1.7" stroke-opacity="0.86" stroke-linecap="round"/>
+    <path d="M67.0 18.8 H93.0" fill="none" stroke="url(#cm-torre-blanco-highlight-crown)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="cm-torre-blanco-corona"/><path d="M48.48 45.20 L53.43 55.93" fill="none" stroke="url(#cm-torre-blanco-highlight-neck)" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round" id="cm-torre-blanco-transicion"/><path d="M62.92 79.30 C65.15 99.80 64.05 115.40 55.16 136.30" fill="none" stroke="url(#cm-torre-blanco-highlight-side)" stroke-width="1.72" stroke-linecap="round" stroke-linejoin="round" id="cm-torre-blanco-cuerpo"/><rect x="35" y="136" width="90" height="21" rx="10.5" fill="url(#cm-torre-blanco-band)" stroke-width="1.5" stroke="#829CAC"/>
+    <rect x="25" y="150" width="110" height="27" rx="12.5" fill="url(#cm-torre-blanco-foot)" stroke-width="1.6" stroke="#829CAC"/>
+    <path d="M72 164 H88" stroke="#86A9BC" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<!-- Visual asset from verified Chessmio RC20; SHA-256 e5909ffcd417da77b45d79bbdc4986f46a2c355736204e1c72febe5cc47301b8. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" role="img"><title>Chessmio RC20 negra n</title><defs><linearGradient id="piece-b-n-main" x1="0%" y1="0%" x2="95%" y2="100%"><stop offset="0%" stop-color="#8b9691"></stop><stop offset="48%" stop-color="#394845"></stop><stop offset="100%" stop-color="#1d2b2b"></stop></linearGradient><linearGradient id="piece-b-n-side" x1="0%" y1="0%" x2="100%" y2="80%"><stop offset="0%" stop-color="#394845"></stop><stop offset="100%" stop-color="#1d2b2b"></stop></linearGradient></defs>
+<path d="M34 94 Q29 82 35 70 L43 60 Q33 67 23 65 L14 62 Q10 60 10 55 Q10 51 14 47 L26 39 L30 28 L34 14 L43 21 L49 11 L60 25 Q73 32 79 46 Q84 60 76 75 L68 91 L70 96Z" fill="url(#piece-b-n-main)" stroke="#142829" stroke-width="2.6" stroke-linejoin="round"></path>
+<path d="M33 16L33 32L42 25Z M49 13L49 32L59 26Z" fill="url(#piece-b-n-side)" stroke="#142829" stroke-width="1.5" stroke-linejoin="round"></path>
+<path d="M59 26Q72 37 76 47L65 42L74 53L65 52L70 63L59 60L63 70L54 65Q57 53 48 41" fill="#182b2d" stroke="#142829" stroke-width="1.25" stroke-linejoin="round"></path>
+<path d="M20 46Q31 36 42 38" fill="none" stroke="#b1cac3" stroke-opacity=".64" stroke-width="3.2" stroke-linecap="round"></path>
+<path d="M15 57Q23 59 32 54M35 50Q39 63 41 77" fill="none" stroke="#142829" stroke-opacity=".48" stroke-width="1.6" stroke-linecap="round"></path>
+<path d="M47 60Q57 72 55 86" fill="none" stroke="#b1cac3" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"></path>
+<circle cx="33" cy="43" r="3.1" fill="#f2e9db"></circle><circle cx="32.25" cy="42.25" r="1" fill="#b1cac3"></circle>
+<ellipse cx="17" cy="54" rx="2.15" ry="1.55" fill="#f2e9db"></ellipse>
+<path d="M29 87H71Q76 87 76 94V97H24V94Q24 87 29 87Z" fill="url(#piece-b-n-side)" stroke="#142829" stroke-width="1.6"></path>
+<ellipse cx="50" cy="97" rx="32" ry="5.5" fill="url(#piece-b-n-main)" stroke="#142829" stroke-width="1.5"></ellipse>
+<path d="M23 97H77Q83 97 83 103V108Q83 112 76 112H24Q17 112 17 108V103Q17 97 23 97Z" fill="url(#piece-b-n-main)" stroke="#142829" stroke-width="2"></path>
+<path d="M24 100H76" stroke="#b1cac3" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"></path>
+<ellipse cx="50" cy="116" rx="33" ry="3" fill="#000" opacity=".13"></ellipse>
+</svg>

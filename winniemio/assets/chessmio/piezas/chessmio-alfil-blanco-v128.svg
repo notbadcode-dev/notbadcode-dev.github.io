@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 184" width="160" height="184" role="img" aria-labelledby="cm-alfil-blanco-title cm-alfil-blanco-desc"><title id="cm-alfil-blanco-title">Chessmio · alfil · blanco · V128</title><desc id="cm-alfil-blanco-desc">Pieza vectorial de ajedrez Playful-Tech, peana canonica y geometria compartida entre colores.</desc><defs>
+    <radialGradient id="cm-alfil-blanco-head" cx="30%" cy="22%" r="83%">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".43" stop-color="#F7FBFE"/><stop offset=".75" stop-color="#C0DAE7"/><stop offset="1" stop-color="#95B9C9"/></radialGradient>
+    
+    <linearGradient id="cm-alfil-blanco-body" x1="0" y1="0" x2="1" y2="0.16">
+      <stop offset="0" stop-color="#719CAF"/><stop offset=".13" stop-color="#BDD9E7"/><stop offset=".29" stop-color="#FFFFFF"/><stop offset=".43" stop-color="#F3F9FD"/><stop offset=".7" stop-color="#A7CADC"/><stop offset="1" stop-color="#5A8399"/></linearGradient>
+    <linearGradient id="cm-alfil-blanco-band" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#C5D5DD"/>
+      <stop offset="0.38" stop-color="#FCFEFF"/>
+      <stop offset="1" stop-color="#C1D1DB"/>
+    </linearGradient>
+    <linearGradient id="cm-alfil-blanco-foot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B5C7D1"/>
+      <stop offset="0.38" stop-color="#EEF5F8"/>
+      <stop offset="1" stop-color="#B7CAD4"/>
+    </linearGradient>
+  <linearGradient id="cm-alfil-blanco-highlight-top" gradientUnits="userSpaceOnUse" x1="51" y1="18" x2="93" y2="54"><stop offset="0" stop-color="#5C8198" stop-opacity="0.08"/><stop offset="0.16" stop-color="#6D8EA2" stop-opacity="0.92"/><stop offset="0.76" stop-color="#7393A7" stop-opacity="0.8"/><stop offset="1" stop-color="#7F99A9" stop-opacity="0.06"/></linearGradient><linearGradient id="cm-alfil-blanco-highlight-side" gradientUnits="userSpaceOnUse" x1="68" y1="79" x2="57" y2="136"><stop offset="0" stop-color="#5C8198" stop-opacity="0.04"/><stop offset="0.16" stop-color="#6D8EA2" stop-opacity="0.79"/><stop offset="0.76" stop-color="#7393A7" stop-opacity="0.67"/><stop offset="1" stop-color="#7F99A9" stop-opacity="0.025"/></linearGradient><linearGradient id="cm-alfil-blanco-highlight-mitre" gradientUnits="userSpaceOnUse" x1="68" y1="41" x2="58" y2="79"><stop offset="0" stop-color="#5C8198" stop-opacity="0.01"/><stop offset="0.16" stop-color="#6D8EA2" stop-opacity="0.73"/><stop offset="0.76" stop-color="#7393A7" stop-opacity="0.6"/><stop offset="1" stop-color="#7F99A9" stop-opacity="0.009"/></linearGradient><linearGradient id="cm-alfil-blanco-collar" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#C5D5DD"/>
+      <stop offset="0.38" stop-color="#FCFEFF"/>
+      <stop offset="1" stop-color="#C1D1DB"/>
+    </linearGradient>
+    </defs>
+  <g transform="translate(0 -3.5)"><path d="M61 94 C63 107 61 122 47 141 L113 141 C99 122 97 107 99 94 Z" fill="url(#cm-alfil-blanco-body)" stroke="#29566C" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/><path d="M75.5 30 C64.2 39.7 57.2 52 53.5 66.5 C50.8 77.1 53.1 85 57.5 89.5 Q80 93.5 102.5 89.5 C108.8 81.1 110.4 73.0 107 63.2 Q106.0 60.2 104.7 57.4 L82.6 77.8 Q79.0 81.0 74.9 77.9 Q72.0 75.2 74.4 71.8 L98.1 45.7 C93.4 39.2 88.3 33.9 84.5 30 Z" fill="url(#cm-alfil-blanco-head)" stroke="#29566C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd"/><path d="M69.95 44.10 C63.45 52.45 59.60 61.40 59.70 70.10" fill="none" stroke="url(#cm-alfil-blanco-highlight-mitre)" stroke-linecap="round" stroke-width="1.65"/><path d="M65.05 101.00 C66.35 116.10 60.30 129.70 53.50 137.00" fill="none" stroke="url(#cm-alfil-blanco-highlight-side)" stroke-linecap="round" stroke-width="1.65"/><rect x="54" y="85.5" width="52" height="12.5" rx="6.25" fill="url(#cm-alfil-blanco-collar)" stroke="#29566C" stroke-width="2.0"/><path d="M76 91.8 H84" fill="none" stroke="#6EADC8" stroke-linecap="round" stroke-opacity="0.85"/><circle cx="80" cy="21.8" r="10.0" fill="url(#cm-alfil-blanco-head)" stroke="#29566C" stroke-width="2.2"/><path d="M74.3 18.7 A6.9 6.9 0 0 1 82.9 15.5" fill="none" stroke="url(#cm-alfil-blanco-highlight-top)" stroke-linecap="round" stroke-width="1.65"/><rect x="35" y="136" width="90" height="21" rx="10.5" fill="url(#cm-alfil-blanco-band)" stroke-width="1.5" stroke="#829CAC"/><rect x="25" y="150" width="110" height="27" rx="12.5" fill="url(#cm-alfil-blanco-foot)" stroke-width="1.6" stroke="#829CAC"/><path d="M72 164 H88" stroke="#86A9BC" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/></g></svg>

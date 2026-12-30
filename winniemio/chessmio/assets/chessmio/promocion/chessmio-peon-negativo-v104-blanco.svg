@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 11 120 170" width="120" height="170" role="img">
+  <title>Chessmio · peón v104 · negativo integrado · blanco</title>
+  <path d="M68 55 C69 64 68 71 66 79 H94 C92 71 91 64 92 55 Z" fill="#86A9BC" opacity="0.9"/>
+  <path d="M67 81 C69 100 65 116 55 128 Q48 137 42 141 Q80 147 118 141 Q112 137 105 128 C95 116 91 100 93 81 Z" fill="#86A9BC" opacity="0.9"/>
+  <rect x="58.5" y="74.5" width="43" height="11.5" rx="5.75" fill="#86A9BC" opacity="0.9"/>
+  <circle cx="80" cy="38" r="25.5" fill="#86A9BC" opacity="0.9"/>
+  <rect x="35" y="136" width="90" height="21" rx="10.5" fill="#86A9BC" opacity="0.9"/>
+  <rect x="25" y="150" width="110" height="27" rx="12.5" fill="#86A9BC" opacity="0.9"/>
+</svg>

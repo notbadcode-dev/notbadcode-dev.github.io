@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 184" width="160" height="184" role="img" aria-labelledby="chessmio-caballo-negro-title chessmio-caballo-negro-desc">
+  <title id="chessmio-caballo-negro-title">Chessmio · caballo · negro · V120</title>
+  <desc id="chessmio-caballo-negro-desc">Pieza vectorial de ajedrez Playful-Tech, peana canonica y geometria compartida entre colores.</desc>
+  <defs>
+    
+    
+    <linearGradient id="cm-caballo-negro-body" x1="0" y1="0" x2="1" y2="0.16">
+      <stop offset="0" stop-color="#4478B7"/><stop offset=".13" stop-color="#7FB5E8"/><stop offset=".29" stop-color="#AECFEF"/><stop offset=".43" stop-color="#8CBEEE"/><stop offset=".7" stop-color="#4B86C9"/><stop offset="1" stop-color="#346BAF"/></linearGradient>
+    <linearGradient id="cm-caballo-negro-band" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#334B5F"/>
+      <stop offset="0.38" stop-color="#738FA1"/>
+      <stop offset="1" stop-color="#324B5D"/>
+    </linearGradient>
+    <linearGradient id="cm-caballo-negro-foot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2E4A5D"/>
+      <stop offset="0.38" stop-color="#688597"/>
+      <stop offset="1" stop-color="#2D495C"/>
+    </linearGradient>
+  <linearGradient id="cm-caballo-negro-highlight-face" gradientUnits="userSpaceOnUse" x1="75" y1="34" x2="47" y2="65"><stop offset="0" stop-color="#B0E0F9" stop-opacity="0.0344"/><stop offset="0.16" stop-color="#C4F2FF" stop-opacity="0.6794"/><stop offset="0.76" stop-color="#ABD8F0" stop-opacity="0.5762"/><stop offset="1" stop-color="#9AC3DC" stop-opacity="0.0215"/></linearGradient><linearGradient id="cm-caballo-negro-highlight-throat" gradientUnits="userSpaceOnUse" x1="81" y1="89" x2="61" y2="129"><stop offset="0" stop-color="#B0E0F9" stop-opacity="0.0086"/><stop offset="0.16" stop-color="#C4F2FF" stop-opacity="0.6192"/><stop offset="0.76" stop-color="#ABD8F0" stop-opacity="0.4644"/><stop offset="1" stop-color="#9AC3DC" stop-opacity="0.00774"/></linearGradient><linearGradient id="cm-caballo-negro-sombra-suave" gradientUnits="userSpaceOnUse" x1="86" y1="82" x2="122" y2="82"><stop offset="0" stop-color="#0A203A" stop-opacity="0"/><stop offset=".28" stop-color="#0A203A" stop-opacity="0"/><stop offset=".6" stop-color="#0A203A" stop-opacity="0.038"/><stop offset=".82" stop-color="#0A203A" stop-opacity="0.089"/><stop offset="1" stop-color="#0A203A" stop-opacity="0.145"/></linearGradient></defs>
+  <g transform="translate(0 -3.5)">
+    <path d="M76.4 15.8 Q78.5 14.6 81 16.4 L103.8 32.1 C113.8 38.7 118.5 48.2 119 58.2 C120.5 88.3 115 116.2 108.6 142 L57.4 142 L54.2 131 Q50.9 120.5 57.5 111.2 L87.4 80.2 Q92 75.0 85.5 75.2 C75.4 75.4 66.6 81.7 55.8 89.0 Q53.2 90.2 50.3 87.4 L39.3 79.6 Q33.8 79.2 33.8 74.5 L33.8 68.2 Q33.8 65.2 39.7 62.1 L72.6 31.2 Q76.5 27.7 76.5 24 L76.5 18.1 Q76.5 16.8 76.4 15.8 Z" fill="url(#cm-caballo-negro-body)" stroke="#DBF0FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="cm-caballo-negro-sombra-difusa" d="M76.4 15.8 Q78.5 14.6 81 16.4 L103.8 32.1 C113.8 38.7 118.5 48.2 119 58.2 C120.5 88.3 115 116.2 108.6 142 L57.4 142 L54.2 131 Q50.9 120.5 57.5 111.2 L87.4 80.2 Q92 75.0 85.5 75.2 C75.4 75.4 66.6 81.7 55.8 89.0 Q53.2 90.2 50.3 87.4 L39.3 79.6 Q33.8 79.2 33.8 74.5 L33.8 68.2 Q33.8 65.2 39.7 62.1 L72.6 31.2 Q76.5 27.7 76.5 24 L76.5 18.1 Q76.5 16.8 76.4 15.8 Z" fill="url(#cm-caballo-negro-sombra-suave)" stroke="none"/><path d="M72.02 38.56 Q60.93 49.75 49.76 61.19" fill="none" stroke="url(#cm-caballo-negro-highlight-face)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" id="cm-caballo-negro-frente"/><path d="M83.63 90.22 C77.10 97.22 67.80 107.20 61.02 114.47 Q57.35 118.87 57.90 124.50" fill="none" stroke="url(#cm-caballo-negro-highlight-throat)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="cm-caballo-negro-cuello"/><rect x="35" y="136" width="90" height="21" rx="10.5" fill="url(#cm-caballo-negro-band)" stroke-width="1.5" stroke="#7292A5"/>
+    <rect x="25" y="150" width="110" height="27" rx="12.5" fill="url(#cm-caballo-negro-foot)" stroke-width="1.6" stroke="#7292A5"/>
+    <path d="M72 164 H88" stroke="#A6C7D3" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+  </g>
+</svg>
